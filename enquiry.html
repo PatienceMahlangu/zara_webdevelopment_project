@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enquiry</title>
+     <link rel="stylesheet" href="css_assets/style.css">
+
+</head>
+<body>
+
+<header>
+    <h1>Enquiry</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="products.html">Products</a>
+    <a href="enquiry.html">Enquiry</a>
+    <a href="contact.html">Contact</a>
+    
+</nav>
+
+<div class="form-container">
+    <h2>Send Us an Enquiry</h2>
+
+    <form>
+
+        <input type="text" placeholder="Full Name" required>
+<br>
+<br>
+        <input type="email" placeholder="Email Address" required>
+<br>
+<br>
+        <input type="tel" placeholder="Phone Number">
+<br>
+<br>
+        <select id="enquiryType" onchange="toggleFields()" required>
+            <option value="">Select Enquiry Type</option>
+            <option value="product">Product Enquiry</option>
+            <option value="service">Service Enquiry</option>
+            <option value="volunteer">Volunteer (NPO)</option>
+            <option value="sponsor">Sponsorship (NPO)</option>
+        </select>
+<br>
+<br>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+
+        <div id="npoFields" style="display:none;">
+            <textarea placeholder="Why are you interested?"></textarea>
+            <input type="text" placeholder="Availability (Volunteers)">
+            <input type="text" placeholder="Type of Sponsorship">
+        </div>
+<br>
+<br>
+        <button type="submit" class="button">Submit Enquiry</button>
+
+    </form>
+</div>
+
+</body>
+</html>
