@@ -47,9 +47,20 @@ nav a:hover{
 
 }
 
-
 .container p{
     font-size: 18px;
     text-align: justify;
 }
 
+.product img{
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.product img:hover{
+    transform: scale(1.05);
+}
+
+#lightbox img{
+    border-radius: 10px;
+}
